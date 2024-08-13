@@ -180,3 +180,4 @@
 - [2024-08-03T20:43:56] Update README architecture diagrams and quickstart commands (v1.5)
 - [2024-08-06T15:34:54] Add additional unit tests and integration edge-case handlers (v1.6)
 - [2024-08-09T15:16:43] Tune hyperparameters and inference latency thresholds (v1.7)
+- [2024-08-13T12:22:05] Improve API response latency and payload sanitization (v1.8)
