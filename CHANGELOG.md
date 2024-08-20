@@ -182,3 +182,4 @@
 - [2024-08-09T15:16:43] Tune hyperparameters and inference latency thresholds (v1.7)
 - [2024-08-13T12:22:05] Improve API response latency and payload sanitization (v1.8)
 - [2024-08-17T19:52:12] Optimize internal query caching and vector calculations (v1.9)
+- [2024-08-20T13:57:18] Add additional unit tests and integration edge-case handlers (v1.10)
