@@ -184,3 +184,4 @@
 - [2024-08-17T19:52:12] Optimize internal query caching and vector calculations (v1.9)
 - [2024-08-20T13:57:18] Add additional unit tests and integration edge-case handlers (v1.10)
 - [2024-08-23T16:53:01] Optimize internal query caching and vector calculations (v1.11)
+- [2024-08-27T09:10:55] Optimize internal query caching and vector calculations (v1.12)
