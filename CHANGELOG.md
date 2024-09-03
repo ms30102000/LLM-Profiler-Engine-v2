@@ -186,3 +186,4 @@
 - [2024-08-23T16:53:01] Optimize internal query caching and vector calculations (v1.11)
 - [2024-08-27T09:10:55] Optimize internal query caching and vector calculations (v1.12)
 - [2024-08-30T16:21:06] Refactor core module performance and memory allocation (v1.13)
+- [2024-09-02T17:50:46] Fix minor formatting and docstring type hints (v1.14)
