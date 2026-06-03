@@ -205,3 +205,4 @@
 - [2024-10-24T14:42:22] Update README architecture diagrams and quickstart commands (v1.30)
 - [2026-05-29T20:47:45] Improve API response latency and payload sanitization (v1.31)
 - [2026-05-31T20:25:59] Fix minor formatting and docstring type hints (v1.32)
+- [2026-06-02T17:31:23] Update dependency configurations and security policy (v1.33)
