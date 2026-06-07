@@ -207,3 +207,4 @@
 - [2026-05-31T20:25:59] Fix minor formatting and docstring type hints (v1.32)
 - [2026-06-02T17:31:23] Update dependency configurations and security policy (v1.33)
 - [2026-06-05T19:52:12] Tune hyperparameters and inference latency thresholds (v1.34)
+- [2026-06-07T10:22:13] Update README architecture diagrams and quickstart commands (v1.35)
