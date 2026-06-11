@@ -209,3 +209,4 @@
 - [2026-06-05T19:52:12] Tune hyperparameters and inference latency thresholds (v1.34)
 - [2026-06-07T10:22:13] Update README architecture diagrams and quickstart commands (v1.35)
 - [2026-06-09T11:39:53] Refactor core module performance and memory allocation (v1.36)
+- [2026-06-11T09:49:13] Fix minor formatting and docstring type hints (v1.37)
