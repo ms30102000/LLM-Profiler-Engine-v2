@@ -210,3 +210,4 @@
 - [2026-06-07T10:22:13] Update README architecture diagrams and quickstart commands (v1.35)
 - [2026-06-09T11:39:53] Refactor core module performance and memory allocation (v1.36)
 - [2026-06-11T09:49:13] Fix minor formatting and docstring type hints (v1.37)
+- [2026-06-14T12:18:41] Add benchmark profile generator and validation dataset (v1.38)
